@@ -43,7 +43,7 @@ function App() {
   } else {
     return (
       // Dynamic basename based on environment
-      <BrowserRouter basename={basename}>
+      <BrowserRouter basename="/csi205/">
         <Routes>
           {/* All routes use AppLayout wrapper for consistent header/footer */}
           <Route
